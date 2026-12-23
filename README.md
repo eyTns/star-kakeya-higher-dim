@@ -62,7 +62,7 @@ lake build
 
 - The mathematics and the Lean code were produced with Claude, an AI model by Anthropic.
 - The work has not been peer reviewed.
-- A literature search found no earlier solution in dimension three or higher. This is not a claim of priority. If you know of related work, please open an issue.
+- A literature search found no earlier solution in dimension three or higher. This is not a claim of priority.
 
 ## Related work
 
@@ -81,4 +81,4 @@ lake build
 
 최종 결과는 `StarKakeya.lean`에 있고, 보조정리는 `StarKakeya` 폴더에 있습니다.
 
-수학적 내용과 Lean 코드는 Anthropic의 AI 모델인 Claude로 만들었습니다. 동료 심사는 받지 않았습니다. 문헌 검색에서 3차원 이상을 먼저 해결한 연구는 찾지 못했지만, 최초라고 주장하지는 않습니다.
+수학적 내용과 Lean 코드는 Anthropic의 AI 모델인 Claude로 만들었습니다. 동료 심사는 받지 않았습니다. 문헌 검색에서 3차원 이상을 먼저 해결한 연구는 찾지 못했지만, 이 내용이 최초라고 주장하는 것은 아닙니다.
